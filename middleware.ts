@@ -17,6 +17,9 @@ const PUBLIC_API = [
   // Scheduler cron worker: hit by Vercel Cron with no admin session. It is not
   // open — it verifies CRON_SECRET itself (see app/api/scheduler/run/route.ts).
   "/api/scheduler/run",
+  // Metro PC Poster Tool publishing webhook: no admin session, verifies
+  // INSIGHTS_WEBHOOK_KEY itself (see app/api/insights/webhook/route.ts).
+  "/api/insights/webhook",
 ];
 
 function hexToBytes(hex: string): ArrayBuffer {

@@ -146,3 +146,60 @@ h1, h2, h3, h4, h5, h6 {
 .animate-slide-up {
   animation: slideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
+
+/* ---------------------------------------------------------- insights
+   Body copy of /insights/[slug]. Content is sanitised to <p> and <h2> in
+   lib/insights.ts; the other rules are kept in case that list is widened.
+   Same palette and type as the rest of the public site. */
+.article-copy {
+  font-size: 1.0625rem;
+  line-height: 1.85;
+  color: #374151;
+}
+.article-copy > :first-child { margin-top: 0; }
+.article-copy p { margin: 0 0 1.4rem; }
+.article-copy h2,
+.article-copy h3,
+.article-copy h4 {
+  font-family: var(--font-heading);
+  color: var(--color-dark);
+  font-weight: 800;
+  line-height: 1.25;
+}
+.article-copy h2 { margin: 2.75rem 0 1rem; font-size: 1.75rem; }
+.article-copy h3 { margin: 2.25rem 0 0.75rem; font-size: 1.35rem; }
+.article-copy h4 { margin: 1.75rem 0 0.5rem; font-size: 1.1rem; }
+.article-copy strong,
+.article-copy b { color: var(--color-dark); font-weight: 700; }
+.article-copy em,
+.article-copy i { font-style: italic; }
+.article-copy a {
+  color: var(--color-red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.article-copy a:hover { color: var(--color-red-dark); }
+.article-copy ul,
+.article-copy ol { margin: 0 0 1.4rem; padding-left: 1.4rem; }
+.article-copy ul { list-style: disc; }
+.article-copy ol { list-style: decimal; }
+.article-copy li { margin-bottom: 0.5rem; }
+.article-copy li::marker { color: var(--color-red); }
+.article-copy blockquote {
+  margin: 2rem 0;
+  border-left: 3px solid var(--color-red);
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  color: var(--color-dark);
+}
+.article-copy hr { margin: 2.5rem 0; border: 0; border-top: 1px solid var(--color-border); }
+.article-copy img { margin: 2rem 0; max-width: 100%; height: auto; border-radius: 1.5rem; }
+.article-copy figcaption { margin-top: -1.25rem; font-size: 0.875rem; color: var(--color-gray); }
+.article-copy table { margin: 2rem 0; width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+.article-copy th,
+.article-copy td { border: 1px solid var(--color-border); padding: 0.6rem 0.85rem; text-align: left; }
+.article-copy th { background: var(--color-light); color: var(--color-dark); font-weight: 700; }
+.article-copy code { font-size: 0.9em; background: var(--color-light); padding: 0.1rem 0.35rem; border-radius: 0.35rem; }
+.article-copy pre { margin: 1.5rem 0; overflow-x: auto; padding: 1rem; border-radius: 1rem; background: var(--color-light); }
+.article-copy pre code { padding: 0; background: none; }
