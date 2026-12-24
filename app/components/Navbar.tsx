@@ -6,7 +6,7 @@ import { Briefcase } from "lucide-react";
 import Link from "next/link";
 
 const links = [
-  { label: "Home", href: "/" },
+  { label: "Home", href: "/profile" },
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
   { label: "Find the Right People", href: "/find-the-right-people" },
