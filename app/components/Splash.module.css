@@ -1,8 +1,8 @@
 .page {
-  --ink: #18191f;
+  --ink: #fff;
   --red: #c51831;
-  --line: #dcd7d1;
-  --paper: #fbf9f5;
+  --line: rgba(255,255,255,.22);
+  --paper: #c51831;
   min-height: 100svh;
   color: var(--ink);
   background: var(--paper);
@@ -506,4 +506,45 @@
   .splash a {
     transition: none;
   }
+}
+
+/* Swiss red background — targeted overrides */
+.splash .monogram span,
+.splash h1 span,
+.splash strong span,
+.splash i { color: rgba(255,255,255,.5); }
+
+.splash .eyebrow { color: rgba(255,255,255,.82); }
+.splash .eyebrow:before { background: rgba(255,255,255,.82); }
+
+.splash p { color: rgba(255,255,255,.82); }
+
+.splash small { color: rgba(255,255,255,.6); }
+
+.splash .identity { color: rgba(255,255,255,.92); }
+
+.splash .primary { background: #18191f; box-shadow: 0 6px 15px rgba(0,0,0,.35); }
+
+.splash .secondary { border-color: rgba(255,255,255,.45); }
+
+.splash .note { color: rgba(255,255,255,.75); }
+.splash .note span { color: #fff; }
+
+.splash .arch { background: rgba(0,0,0,.18); }
+.splash .arch:before,
+.splash .arch:after { border-color: rgba(0,0,0,.08); }
+
+.splash .film { color: #18191f; }
+.splash .film small { color: var(--red); }
+
+.splash .numbers div { color: rgba(255,255,255,.72); }
+.splash strong { color: #fff; }
+
+.splash footer { color: rgba(255,255,255,.72); }
+.splash footer span:before { background: rgba(255,255,255,.5); }
+
+@media (hover:hover) {
+  .splash .about:hover { color: rgba(255,255,255,.65); }
+  .splash .actions a:hover,
+  .splash .contact:hover { background: rgba(0,0,0,.28); color: white; border-color: transparent; }
 }
