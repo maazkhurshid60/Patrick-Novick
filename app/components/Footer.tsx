@@ -11,21 +11,13 @@ export default function Footer() {
     >
       <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
         {/* Logo */}
-        <div className="flex items-center gap-1">
-          <span
-            className="text-base font-bold tracking-tight text-white"
-            style={{ fontFamily: "var(--font-heading)" }}
-          >
-            Patrick
+        <div className="flex items-center">
+          <span style={{ fontSize: 35, fontWeight: 900, letterSpacing: "-0.105em", paddingRight: 18, fontFamily: "Arial, Helvetica, sans-serif", lineHeight: 1, color: "#fff" }}>
+            PN<span style={{ color: "var(--color-red)" }}>.</span>
           </span>
-          <span className="text-base font-bold" style={{ color: "var(--color-red)" }}>
-            .
-          </span>
-          <span
-            className="text-base font-bold tracking-tight text-white"
-            style={{ fontFamily: "var(--font-heading)" }}
-          >
-            Novick
+          <span style={{ borderLeft: "1px solid rgba(255,255,255,0.2)", paddingLeft: 17, fontFamily: "Arial, Helvetica, sans-serif", fontWeight: 700, letterSpacing: "-0.035em", fontSize: 16, lineHeight: 1.2, color: "#fff" }}>
+            Patrick Novick
+            <small style={{ display: "block", fontSize: 10, letterSpacing: "0.15em", marginTop: 4, color: "rgba(255,255,255,0.5)", textTransform: "uppercase", fontWeight: 700 }}>Metro Associates</small>
           </span>
         </div>
 
