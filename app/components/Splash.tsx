@@ -41,7 +41,7 @@ export default function Splash() {
             <div><strong>100 <i>&amp;</i> 500</strong>Fortune recruiting focus</div>
           </section>
           <footer aria-label="Specialties">
-            <span>DOT &amp; Transportation</span><span>Civil Engineering</span><span>Construction Inspection</span><span>MEP Engineering</span><span>Government &amp; Defense</span>
+            <Link href="/dot-transportation-recruiter"><span>DOT &amp; Transportation</span></Link><Link href="/civil-engineering-recruiter"><span>Civil Engineering</span></Link><Link href="/construction-inspection-recruiter"><span>Construction Inspection</span></Link><Link href="/mep-recruiter"><span>MEP Engineering</span></Link><Link href="/government-defense-recruiter"><span>Government &amp; Defense</span></Link>
           </footer>
         </main>
       </div>

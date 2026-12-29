@@ -38,24 +38,13 @@ export default function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-1">
-          <span
-            className="text-xl font-bold tracking-tight"
-            style={{ fontFamily: "var(--font-heading)", color: "var(--color-dark)" }}
-          >
-            Patrick
+        <Link href="/" className="flex items-center gap-0 text-decoration-none" style={{ textDecoration: "none", color: "inherit" }}>
+          <span style={{ fontSize: 35, fontWeight: 900, letterSpacing: "-0.105em", paddingRight: 18, fontFamily: "Arial, Helvetica, sans-serif", lineHeight: 1 }}>
+            PN<span style={{ color: "var(--color-red)" }}>.</span>
           </span>
-          <span
-            className="text-xl font-bold tracking-tight"
-            style={{ color: "var(--color-red)" }}
-          >
-            .
-          </span>
-          <span
-            className="text-xl font-bold tracking-tight"
-            style={{ fontFamily: "var(--font-heading)", color: "var(--color-dark)" }}
-          >
-            Novick
+          <span style={{ borderLeft: "1px solid #dcd7d1", paddingLeft: 17, fontFamily: "Arial, Helvetica, sans-serif", fontWeight: 700, letterSpacing: "-0.035em", fontSize: 16, lineHeight: 1.2 }}>
+            Patrick Novick
+            <small style={{ display: "block", fontSize: 10, letterSpacing: "0.15em", marginTop: 4, color: "#63616a", textTransform: "uppercase", fontWeight: 700 }}>Metro Associates</small>
           </span>
         </Link>
 
@@ -65,7 +54,7 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium transition-colors duration-200 relative group"
+              className="text-xs font-medium transition-colors duration-200 relative group"
               style={{ color: "var(--color-gray)" }}
             >
               {link.label}
